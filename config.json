@@ -72,6 +72,25 @@
           "type": "python"
         }
       ]
+    },
+    {
+      "id": "testing-debugging",
+      "title": "Testing and Debugging in Python",
+      "description": "Learn to write unit tests with pytest, verify code correctness, and debug systematically using a Calculator project.",
+      "path": "assignments/testing-debugging",
+      "dueDate": "2026-07-12",
+      "attachments": [
+        {
+          "name": "Calculator Module",
+          "file": "calculator.py",
+          "type": "python"
+        },
+        {
+          "name": "Test Suite Template",
+          "file": "test_calculator.py",
+          "type": "python"
+        }
+      ]
     }
   ]
 }
